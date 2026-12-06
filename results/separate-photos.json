@@ -1,0 +1,33 @@
+{
+  "photos": [
+    {
+      "file": "pixmaps/splashscreen-01.jpg",
+      "model_iou": 0.8904329461457233,
+      "centered_disk_iou": 0.4090003911667437,
+      "border_contrast_iou": 0.3579202738405809
+    },
+    {
+      "file": "pixmaps/splashscreen-02.jpg",
+      "model_iou": 0.13669569894079509,
+      "centered_disk_iou": 7.262480572864468e-05,
+      "border_contrast_iou": 0.19561356477447892
+    },
+    {
+      "file": "pixmaps/splashscreen-03.jpg",
+      "model_iou": 0.4768866910341862,
+      "centered_disk_iou": 0.41753050400440533,
+      "border_contrast_iou": 0.4371816229645536
+    },
+    {
+      "file": "style/image-1.jpg",
+      "model_iou": 0.23042081667552516,
+      "centered_disk_iou": 0.44952678211840513,
+      "border_contrast_iou": 0.6976151592017328
+    }
+  ],
+  "means": {
+    "model_iou": 0.4336090381990575,
+    "centered_disk_iou": 0.3190325755238207,
+    "border_contrast_iou": 0.42208265519533655
+  }
+}

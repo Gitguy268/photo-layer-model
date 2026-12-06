@@ -1,0 +1,80 @@
+{
+  "config": {
+    "size": 112,
+    "batch_size": 6,
+    "steps": 600
+  },
+  "initial_validation": {
+    "count": 40,
+    "alpha_iou": 0.15870629838691686,
+    "center_disk_iou": 0.48853875852654693,
+    "alpha_mae": 0.5051214314997197,
+    "recompose_mae": 0.06582803158089519,
+    "hidden_background_mae": 0.2806525930762291
+  },
+  "validation": [
+    {
+      "step": 100,
+      "count": 40,
+      "alpha_iou": 0.5757007077856421,
+      "center_disk_iou": 0.48853875852654693,
+      "alpha_mae": 0.2882764898240566,
+      "recompose_mae": 0.022400789335370062,
+      "hidden_background_mae": 0.2148567927380403
+    },
+    {
+      "step": 200,
+      "count": 40,
+      "alpha_iou": 0.5636230395772767,
+      "center_disk_iou": 0.48853875852654693,
+      "alpha_mae": 0.22661039549857379,
+      "recompose_mae": 0.012559565907577053,
+      "hidden_background_mae": 0.23426354105273883
+    },
+    {
+      "step": 300,
+      "count": 40,
+      "alpha_iou": 0.5839613549945363,
+      "center_disk_iou": 0.48853875852654693,
+      "alpha_mae": 0.2288702281191945,
+      "recompose_mae": 0.010578383051324636,
+      "hidden_background_mae": 0.21015623932083446
+    },
+    {
+      "step": 400,
+      "count": 40,
+      "alpha_iou": 0.5819100083060443,
+      "center_disk_iou": 0.48853875852654693,
+      "alpha_mae": 0.19383664606139064,
+      "recompose_mae": 0.008084658884763484,
+      "hidden_background_mae": 0.23035624598463375
+    },
+    {
+      "step": 500,
+      "count": 40,
+      "alpha_iou": 0.5838626372543222,
+      "center_disk_iou": 0.48853875852654693,
+      "alpha_mae": 0.22459748685359954,
+      "recompose_mae": 0.008691600093152374,
+      "hidden_background_mae": 0.21019698244829974
+    },
+    {
+      "step": 600,
+      "count": 40,
+      "alpha_iou": 0.6008661257693984,
+      "center_disk_iou": 0.48853875852654693,
+      "alpha_mae": 0.19690582817420363,
+      "recompose_mae": 0.007836368499556556,
+      "hidden_background_mae": 0.21364673500259718
+    }
+  ],
+  "selected_step": 600,
+  "held_out": {
+    "count": 128,
+    "alpha_iou": 0.6530175916963328,
+    "center_disk_iou": 0.45176092706890036,
+    "alpha_mae": 0.16269674910290632,
+    "recompose_mae": 0.0076105772824348605,
+    "hidden_background_mae": 0.21861827866798575
+  }
+}

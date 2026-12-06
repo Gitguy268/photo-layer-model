@@ -1,0 +1,98 @@
+{
+  "selected_step": 100,
+  "config": {
+    "size": 168,
+    "batch_size": 6,
+    "steps": 700,
+    "stage": "stack"
+  },
+  "initial_validation": {
+    "count": 40,
+    "alpha_iou": 0.6113927524019516,
+    "center_disk_iou": 0.4893702798350907,
+    "alpha_mae": 0.1821164026390761,
+    "recompose_mae": 0.004728102660737932,
+    "hidden_background_mae": 0.22328366711735725,
+    "lower_iou": 0.23674370766844047
+  },
+  "validation": [
+    {
+      "step": 100,
+      "count": 40,
+      "alpha_iou": 0.6339111495658919,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.17546554333530368,
+      "recompose_mae": 0.007929463841173856,
+      "hidden_background_mae": 0.21364848266045253,
+      "lower_iou": 0.29686937825856574
+    },
+    {
+      "step": 200,
+      "count": 40,
+      "alpha_iou": 0.6436832740213523,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.17413454833440484,
+      "recompose_mae": 0.0077785459048755005,
+      "hidden_background_mae": 0.1990561880171299,
+      "lower_iou": 0.26978025443505566
+    },
+    {
+      "step": 300,
+      "count": 40,
+      "alpha_iou": 0.6261103026524879,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.18262900282279587,
+      "recompose_mae": 0.007628374251180503,
+      "hidden_background_mae": 0.20697763760884602,
+      "lower_iou": 0.2629299562889255
+    },
+    {
+      "step": 400,
+      "count": 40,
+      "alpha_iou": 0.6158781180221184,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.1647349189443048,
+      "recompose_mae": 0.007697397114498017,
+      "hidden_background_mae": 0.2263463703294595,
+      "lower_iou": 0.30477122378759947
+    },
+    {
+      "step": 500,
+      "count": 40,
+      "alpha_iou": 0.601821978012536,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.18053470673039557,
+      "recompose_mae": 0.010398593340505613,
+      "hidden_background_mae": 0.22543497631947199,
+      "lower_iou": 0.3009114271312769
+    },
+    {
+      "step": 600,
+      "count": 40,
+      "alpha_iou": 0.5991316417698286,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.18256332562305033,
+      "recompose_mae": 0.00905203051825083,
+      "hidden_background_mae": 0.2334401100873947,
+      "lower_iou": 0.2726243696965275
+    },
+    {
+      "step": 700,
+      "count": 40,
+      "alpha_iou": 0.5790456799269194,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.18044379065104293,
+      "recompose_mae": 0.009913991155917757,
+      "hidden_background_mae": 0.22919819702704747,
+      "lower_iou": 0.30255447065865054
+    }
+  ],
+  "held_out": {
+    "count": 128,
+    "alpha_iou": 0.6715976930628493,
+    "center_disk_iou": 0.4519451772543262,
+    "alpha_mae": 0.1479390834338119,
+    "recompose_mae": 0.008000572733422473,
+    "hidden_background_mae": 0.2148534144264656
+  }
+}

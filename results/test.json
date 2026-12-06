@@ -1,0 +1,48 @@
+{
+  "photo_count": 5,
+  "photos": [
+    {
+      "subject": "Flower",
+      "alpha_iou": 0.07949253431312331,
+      "centered_disk_iou": 0.43726477781624473,
+      "border_contrast_iou": 0.45750349064507123
+    },
+    {
+      "subject": "Hockey",
+      "alpha_iou": 0.3753065101018822,
+      "centered_disk_iou": 0.38223649480907973,
+      "border_contrast_iou": 0.5383605461663324
+    },
+    {
+      "subject": "Medal",
+      "alpha_iou": 0.0,
+      "centered_disk_iou": 0.4851442230286217,
+      "border_contrast_iou": 0.506607383921826
+    },
+    {
+      "subject": "Smack",
+      "alpha_iou": 0.2196798835940342,
+      "centered_disk_iou": 0.5361430336371478,
+      "border_contrast_iou": 0.8087082816424097
+    },
+    {
+      "subject": "Yellow Daisy",
+      "alpha_iou": 0.5327584211135548,
+      "centered_disk_iou": 0.672454690337645,
+      "border_contrast_iou": 0.6825776965265082
+    }
+  ],
+  "photo_means": {
+    "alpha_iou": 0.2414474698245189,
+    "centered_disk_iou": 0.5026486439257478,
+    "border_contrast_iou": 0.5987514797804295
+  },
+  "two_subject_count": 64,
+  "two_subject_means": {
+    "front_iou": 0.42641525067135944,
+    "lower_iou": 0.28105135089992883,
+    "union_iou": 0.5792659050126504,
+    "two_subjects_exported": 0.875,
+    "recompose_mae": 0.02064832095128271
+  }
+}

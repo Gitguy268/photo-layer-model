@@ -1,0 +1,107 @@
+{
+  "config": {
+    "size": 168,
+    "batch_size": 6,
+    "steps": 900
+  },
+  "initial_validation": {
+    "count": 40,
+    "alpha_iou": 0.5959496374391565,
+    "center_disk_iou": 0.4893702798350907,
+    "alpha_mae": 0.19164143092930316,
+    "recompose_mae": 0.007486498677462805,
+    "hidden_background_mae": 0.22279398068785666
+  },
+  "validation": [
+    {
+      "step": 100,
+      "count": 40,
+      "alpha_iou": 0.5381038363550916,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.22389642857015132,
+      "recompose_mae": 0.0062046985083725305,
+      "hidden_background_mae": 0.24597884565591813
+    },
+    {
+      "step": 200,
+      "count": 40,
+      "alpha_iou": 0.5743670202812603,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.19356980137526988,
+      "recompose_mae": 0.007682018288323889,
+      "hidden_background_mae": 0.24583707948525746
+    },
+    {
+      "step": 300,
+      "count": 40,
+      "alpha_iou": 0.5853818628806247,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.19222229570150376,
+      "recompose_mae": 0.006141576520167291,
+      "hidden_background_mae": 0.22994032117227714
+    },
+    {
+      "step": 400,
+      "count": 40,
+      "alpha_iou": 0.6113927524019516,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.1821164026390761,
+      "recompose_mae": 0.004728102660737932,
+      "hidden_background_mae": 0.22328366711735725
+    },
+    {
+      "step": 500,
+      "count": 40,
+      "alpha_iou": 0.5924845084244098,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.1958448676392436,
+      "recompose_mae": 0.00860255325678736,
+      "hidden_background_mae": 0.22098625227808952
+    },
+    {
+      "step": 600,
+      "count": 40,
+      "alpha_iou": 0.5795623390666449,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.1981183215044439,
+      "recompose_mae": 0.0059416956530185415,
+      "hidden_background_mae": 0.23034482796986896
+    },
+    {
+      "step": 700,
+      "count": 40,
+      "alpha_iou": 0.5525212643074662,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.19257115034852176,
+      "recompose_mae": 0.00503220548880563,
+      "hidden_background_mae": 0.24738506178061168
+    },
+    {
+      "step": 800,
+      "count": 40,
+      "alpha_iou": 0.5380856281663317,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.2109813790768385,
+      "recompose_mae": 0.006420714859268628,
+      "hidden_background_mae": 0.24846082429091135
+    },
+    {
+      "step": 900,
+      "count": 40,
+      "alpha_iou": 0.5388580338911565,
+      "center_disk_iou": 0.4893702798350907,
+      "alpha_mae": 0.20554061708971857,
+      "recompose_mae": 0.004890294153301511,
+      "hidden_background_mae": 0.24661636600891748
+    }
+  ],
+  "selected_step": 400,
+  "held_out": {
+    "count": 128,
+    "alpha_iou": 0.6562055279203061,
+    "center_disk_iou": 0.4519451772543262,
+    "alpha_mae": 0.15227196017258393,
+    "recompose_mae": 0.004700499768674149,
+    "hidden_background_mae": 0.21723095910971638
+  }
+}
